@@ -1,0 +1,6 @@
+last-run.log
+*.pck
+*.sha256
+*.uid
+dist/
+.godot/

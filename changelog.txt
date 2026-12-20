@@ -1,0 +1,6 @@
+v1.0.0
+- New: 3D location overlay: axis-aligned region boxes, oriented house boxes from local floor rectangles, oriented landmark/town-building boxes, and two-ring sphere scaffolds for painted hot spots and living-world places.
+- New: readable living-world labels (owners, vacant/inactive houses, home anchors, outdoor spots) with inactive records muted and excluded from current-location selection.
+- New: depth-tested translucent normal geometry, x-ray green highlight for the innermost shape containing you, readable labels, and a smaller pony-info font with navigator state shown before its destination.
+- New: per-pony AI location belief, nearest place, and day/life/model/navigator/legacy goals with coloured goal lines and target cubes.
+- New: `locdebug` debug-console command (status with no argument, `true|false`, `layer <layer>`, `radius <metres>`, `dump [pony]`), plus optional `/locdebug` registration through the Chat Commands mod API using nested subcommands when Chat Commands supports them.

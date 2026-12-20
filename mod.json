@@ -1,0 +1,10 @@
+{
+	"id": "location_debug",
+	"name": "Location Debug",
+	"version": "1.0.0",
+	"author": "Anon",
+	"description": "Draws regions and named places as oriented boxes and painted hot spots/living-world places as two-ring sphere scaffolds, and labels each pony with where the AI thinks she is and her current goals.",
+	"game_version": "0.4.0.1-maredev",
+	"entry": "res://mods/location_debug/main.gd",
+	"extends": ["res://mods/location_debug/ext/command_console.gd"]
+}
