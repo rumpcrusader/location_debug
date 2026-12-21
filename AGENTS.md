@@ -182,7 +182,7 @@ XDG_DATA_HOME=/tmp/xdg-locdebug godot --headless --xr-mode off --path ../.. --sc
   `$XDG_DATA_HOME/home-equestria-public/mods/location_debug.pck` and run
   `res://tools/modding/list_mods_probe.gd` or `tests/test_console.gd`.
 - To verify the optional bridge, build the working-tree `chat_commands` pack without touching its
-  repo (`cd ../chat_commands && XDG_DATA_HOME=/tmp/opencode/xdg-chatbuild ./build.sh --out /tmp/opencode/chat_commands-subcommands.pck`),
+  repo (`cd ../chat_commands && XDG_DATA_HOME=/tmp/xdg-chatbuild ./build.sh --out /tmp/chat_commands-subcommands.pck`),
   copy it as `chat_commands.pck` into an isolated profile's `home-equestria-public/mods/`, and run
   `tests/test_console.gd` there; it then runs the new subcommand integration assertions. Test the
   old `mods/chat_commands/dist/chat_commands-1.0.0.pck` in another profile for the legacy fallback
@@ -210,10 +210,9 @@ XDG_DATA_HOME=/tmp/xdg-locdebug godot --headless --xr-mode off --path ../.. --sc
 
 ## Git, release and CI
 
-- Git identity used for this repo: `rumpcrusader <rump@example.com>` (matches `chat_commands`).
-- Origin URL uses the same SSH host alias as `chat_commands`:
-  `git@github-horsefucker:rumpcrusader/location_debug.git` (alias maps to `github.com` with
-  `~/.ssh/id_ed25519_rumpcrusader`). Default branch is `master`, tracking `origin/master`.
+- Use the repository's configured Git identity and origin remote. Do not put personal SSH aliases,
+  key paths, remote URLs, or contact details in tracked files.
+- Default branch is `master`, tracking `origin/master`.
 - Do not push or tag unless the maintainer asks. Commit locally and keep the working tree clean.
 - Version `1.0.0` lives in `mod.json`; `changelog.txt` starts with `v1.0.0`. For a release, bump
   `mod.json.version`, prepend a `vX.Y.Z` changelog section, commit, then push the default branch and
